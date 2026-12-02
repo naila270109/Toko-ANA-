@@ -3,7 +3,7 @@ app.py - Versi AWAL Toko ANA (belum dimodularisasi).
 Data, logika, dan tampilan masih jadi satu file.
 Jalankan dengan: python app.py
 
-Dikerjakan oleh: ANGGOTA 1
+Dikerjakan oleh: ANGGOTA 3 (Aura Dwi Puspita. 2603092)
 """
 
 # Data produk disimpan di list (hilang saat program ditutup)
